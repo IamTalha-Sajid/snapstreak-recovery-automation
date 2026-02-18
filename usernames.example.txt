@@ -1,0 +1,5 @@
+# One Snapchat username per line (your friend's username for each streak restore).
+# Lines starting with # and empty lines are ignored.
+
+friend_username_1
+friend_username_2

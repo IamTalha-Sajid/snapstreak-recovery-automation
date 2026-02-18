@@ -1,0 +1,5 @@
+# Copy to .env or export these in your shell. Do not commit real values.
+
+export SNAPCHAT_USERNAME="your_snapchat_username"
+export SNAPCHAT_EMAIL="your_email@example.com"
+export SNAPCHAT_MOBILE="+1234567890"
